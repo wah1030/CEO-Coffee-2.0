@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CEO COFFEE | 喝出好身体</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800;900&amp;family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "on-error-container": "#93000a",
+                "on-secondary-fixed-variant": "#524600",
+                "error-container": "#ffdad6",
+                "secondary-fixed": "#ffe24c",
+                "surface-container-lowest": "#ffffff",
+                "on-tertiary-container": "#fff9f8",
+                "inverse-on-surface": "#f0f1f1",
+                "on-primary-container": "#fffaf9",
+                "on-secondary-fixed": "#211b00",
+                "surface-container-low": "#f3f3f4",
+                "surface-tint": "#be0037",
+                "on-secondary-container": "#726200",
+                "primary-container": "#e11d48",
+                "inverse-primary": "#ffb3b6",
+                "on-background": "#1a1c1c",
+                "surface": "#f9f9f9",
+                "on-tertiary-fixed-variant": "#6d391e",
+                "on-surface": "#1a1c1c",
+                "on-tertiary": "#ffffff",
+                "on-secondary": "#ffffff",
+                "surface-dim": "#dadada",
+                "secondary": "#6d5e00",
+                "on-primary-fixed-variant": "#920028",
+                "primary": "#b80035",
+                "error": "#ba1a1a",
+                "tertiary-fixed": "#ffdbcc",
+                "tertiary": "#854c30",
+                "on-primary-fixed": "#40000c",
+                "on-tertiary-fixed": "#351000",
+                "surface-bright": "#f9f9f9",
+                "primary-fixed-dim": "#ffb3b6",
+                "surface-container-high": "#e8e8e8",
+                "on-surface-variant": "#5c3f40",
+                "surface-variant": "#e2e2e2",
+                "outline": "#906f70",
+                "surface-container": "#eeeeee",
+                "inverse-surface": "#2f3131",
+                "tertiary-container": "#a26446",
+                "on-error": "#ffffff",
+                "secondary-fixed-dim": "#e2c62d",
+                "secondary-container": "#fcdf46",
+                "background": "#f9f9f9",
+                "on-primary": "#ffffff",
+                "surface-container-highest": "#e2e2e2",
+                "primary-fixed": "#ffdada",
+                "tertiary-fixed-dim": "#ffb694",
+                "outline-variant": "#e5bdbe"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.125rem",
+                "lg": "0.25rem",
+                "xl": "0.5rem",
+                "full": "0.75rem"
+            },
+            "fontFamily": {
+                "label-bold": ["Inter"],
+                "cta-text": ["Montserrat"],
+                "body-md": ["Inter"],
+                "display-lg-mobile": ["Montserrat"],
+                "headline-md-mobile": ["Montserrat"],
+                "headline-md": ["Montserrat"],
+                "subheadline": ["Inter"],
+                "body-lg": ["Inter"],
+                "display-lg": ["Montserrat"]
+            },
+            "fontSize": {
+                "label-bold": ["14px", {"lineHeight": "1", "fontWeight": "700"}],
+                "cta-text": ["18px", {"lineHeight": "1.2", "fontWeight": "800"}],
+                "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                "display-lg-mobile": ["28px", {"lineHeight": "1.2", "fontWeight": "900"}],
+                "headline-md-mobile": ["20px", {"lineHeight": "1.3", "fontWeight": "800"}],
+                "headline-md": ["32px", {"lineHeight": "1.2", "fontWeight": "800"}],
+                "subheadline": ["18px", {"lineHeight": "1.5", "fontWeight": "600"}],
+                "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                "display-lg": ["42px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "900"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 48;
+      }
+      .animate-pulse-custom {
+        animation: pulse 1.5s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: .8; transform: scale(1.05); }
+      }
+      .hard-shadow {
+        box-shadow: 6px 6px 0px 0px rgba(0,0,0,0.8);
+      }
+      .highlight-yellow {
+        background: linear-gradient(180deg,transparent 60%, #fcdf46 60%);
+      }
+      @media (min-width: 768px) {
+        .cta-text-responsive { font-size: 24px; }
+      }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<header class="sticky top-0 w-full z-50 bg-primary border-b-2 border-on-primary-fixed-variant shadow-[4px_4px_0px_0px_rgba(0,0,0,0.2)]">
+<div class="max-w-[1200px] mx-auto flex justify-between items-center px-4 md:px-8 py-3">
+<div class="text-headline-md-mobile font-headline-md-mobile font-black text-on-primary">CEO COFFEE</div>
+<nav class="hidden lg:flex gap-8 items-center">
+<a class="text-on-primary font-medium hover:text-secondary-fixed hover:scale-105 transition-transform duration-150" href="#benefits">Benefits</a>
+<a class="text-on-primary font-medium hover:text-secondary-fixed hover:scale-105 transition-transform duration-150" href="#testimonials">Testimonials</a>
+<a class="text-on-primary font-medium hover:text-secondary-fixed hover:scale-105 transition-transform duration-150" href="#offer">The Offer</a>
+<a class="text-on-primary font-medium hover:text-secondary-fixed hover:scale-105 transition-transform duration-150" href="#faq">FAQ</a>
+</nav>
+<a class="bg-secondary-container text-on-secondary-container px-4 py-2 font-label-bold rounded-lg hover:scale-105 transition-transform duration-150 active:scale-95 inline-block" href="https://wa.link/duaqx4">ORDER NOW</a>
+</div>
+</header>
+<main class="w-full">
+<!-- Hero Section -->
+<section class="bg-primary-container text-on-primary-container pt-12 pb-20 px-4">
+<div class="max-w-[1200px] mx-auto text-center">
+<div class="inline-block bg-secondary-container text-on-secondary-container px-4 py-1 mb-6 font-label-bold animate-bounce hard-shadow">
+                🛑 警告：每天在 Kopitiam 喝的习惯...
+            </div>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg mb-6 leading-tight">
+                换成 <span class="text-secondary-fixed drop-shadow-md">【CEO 灵芝咖啡】</span><br class="hidden sm:block"/>
+                每天 Gao Gao 叹咖啡<br class="hidden sm:block"/>还能 “喝” 出好身体！
+            </h1>
+<p class="font-subheadline text-subheadline mb-8 max-w-2xl mx-auto opacity-90 px-4">
+                不再担心心跳快、胃酸、或身体负担。灵芝加持，健康升级！
+            </p>
+<div class="relative max-w-4xl mx-auto mb-10 group px-4">
+<img alt="Happy seniors drinking coffee" class="w-full rounded-xl border-4 border-on-primary shadow-xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzoA3XBdZ5O1a93QqW3ZoMqcx4htfdOAf_jirnncV6lGqAbkWYhW3uvGr9hykQ1084X36mZa2U5yKuEw5NNgpq4GVrj1JPBqholj75FNseyjSTDE7OCwLY6UadIp_EDgfprDCzCFj3nUS73fNlqddc269w7mPv_umMWlWAGnpd8XanxpYDKdT_r6a4y_3EFm7Xu7CHpSk1JX3NQgS7-itnV16ZTJltRBi3IXYn8bfdRA7xTCIMDF7jDltdYtD1QrCmwTSrgVFeA9sd"/>
+<div class="absolute -top-4 -right-4 sm:right-0 bg-error text-white p-3 sm:p-4 rounded-full font-black animate-pulse-custom hard-shadow z-10 rotate-12 text-sm sm:text-base">
+                    🔥 限量 10 份
+                </div>
+</div>
+<a class="inline-block bg-error text-white font-cta-text cta-text-responsive px-6 md:px-10 py-5 md:py-6 rounded-xl hard-shadow hover:scale-105 transition-transform active:scale-95 group max-w-full" href="https://wa.link/duaqx4">
+                👉 [马上点击！抢走我的健康咖啡！] 👈
+                <span class="block text-sm font-body-md mt-2 opacity-80">Yes! Send me my coffee now!</span>
+</a>
+</div>
+</section>
+<!-- Agitation Section -->
+<section class="py-16 md:py-24 px-4 bg-surface-container-low border-b-4 border-secondary">
+<div class="max-w-[1200px] mx-auto">
+<div class="text-center mb-12 px-4">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Adoi！你是不是也中了这些 “毒咖啡” 的招？</h2>
+<div class="w-24 h-1 bg-primary mx-auto"></div>
+</div>
+<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8 px-4">
+<div class="bg-white p-6 md:p-8 border-2 border-primary-fixed-variant hard-shadow flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-5xl text-error mb-4">error</span>
+<h3 class="font-headline-md-mobile text-headline-md-mobile mb-2">胃酸倒流？</h3>
+<p class="text-body-md">普通咖啡太酸，空腹喝肚子像火烧？</p>
+</div>
+<div class="bg-white p-6 md:p-8 border-2 border-primary-fixed-variant hard-shadow flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-5xl text-error mb-4">heart_broken</span>
+<h3 class="font-headline-md-mobile text-headline-md-mobile mb-2">心跳加速？</h3>
+<p class="text-body-md">咖啡因太强，喝完手抖、心慌慌、睡不着？</p>
+</div>
+<div class="bg-white p-6 md:p-8 border-2 border-primary-fixed-variant hard-shadow flex flex-col items-center text-center sm:col-span-2 lg:col-span-1">
+<span class="material-symbols-outlined text-5xl text-error mb-4">warning</span>
+<h3 class="font-headline-md-mobile text-headline-md-mobile mb-2">3 高隐患？</h3>
+<p class="text-body-md">太多糖和化学奶精，越喝越怕健康亮红灯？</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Solution / Features Section -->
+<section class="py-16 md:py-24 px-4" id="benefits">
+<div class="max-w-[1200px] mx-auto">
+<div class="text-center mb-12 md:mb-16 px-4">
+<h2 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-4 uppercase">Kasi Settle 你的健康烦恼！</h2>
+<p class="font-subheadline text-subheadline text-tertiary">CEO Coffee (灵芝咖啡) 就是你的终极救星！</p>
+</div>
+<div class="flex flex-col lg:flex-row gap-12 items-center px-4">
+<div class="lg:w-1/2">
+<img alt="CEO Coffee product box" class="w-full max-w-sm md:max-w-md mx-auto group-hover:rotate-2 transition-transform" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWeuluUNoUHd1Ilrwbo4QHubB56YyyRyb9h2gRmMScsAcFXmJOQc8wihywm3pQCfk70UrFxZwfn-CQCax_XYvWTsd6m7a09leMghL1hcvQ5eK6zMLjjuUFRJz17zrCKLEBRWXMF1OTgpHS92cMHrpyVuM_Q8bcQ4oJlamZfKer5ageKoqL8fadALWGf6CYGdsEKLsN8w6DA1P5Ip6B-wobQzedRb3eyo2FxeU39cC8gm_6dbci67WmwGU5MV8Bcb_pmfcsPHi1n5J7"/>
+</div>
+<div class="lg:w-1/2 space-y-8">
+<div class="flex gap-4 items-start">
+<div class="bg-secondary-container p-2 rounded-lg shrink-0">
+<span class="material-symbols-outlined text-on-secondary-container" style='font-variation-settings: "FILL" 1;'>shield</span>
+</div>
+<div>
+<h4 class="font-headline-md-mobile text-headline-md-mobile mb-1">Immunity Shield 免疫护盾</h4>
+<p class="text-body-md">添加顶级灵芝，增强体质，抵抗力 Gao Gao！</p>
+</div>
+</div>
+<div class="flex gap-4 items-start">
+<div class="bg-secondary-container p-2 rounded-lg shrink-0">
+<span class="material-symbols-outlined text-on-secondary-container" style='font-variation-settings: "FILL" 1;'>eco</span>
+</div>
+<div>
+<h4 class="font-headline-md-mobile text-headline-md-mobile mb-1">0-Burden Formula 零负担</h4>
+<p class="text-body-md">无反式脂肪，选用椰子油成分，健康又不失浓郁。</p>
+</div>
+</div>
+<div class="flex gap-4 items-start">
+<div class="bg-secondary-container p-2 rounded-lg shrink-0">
+<span class="material-symbols-outlined text-on-secondary-container" style='font-variation-settings: "FILL" 1;'>verified</span>
+</div>
+<div>
+<h4 class="font-headline-md-mobile text-headline-md-mobile mb-1">Non-Acidic Taste 温和不伤胃</h4>
+<p class="text-body-md">精心调配，口感顺滑不带酸，胃寒胃弱也能安心叹。</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Social Proof Section (Videos) -->
+<section class="py-16 md:py-24 px-4 bg-background">
+<div class="max-w-[1200px] mx-auto text-center">
+<h2 class="font-headline-md text-headline-md text-primary mb-12">CEO Coffee 视频</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8 px-4">
+<!-- Video 1 -->
+<div class="relative pb-[56.25%] h-0 overflow-hidden rounded-xl border-4 border-primary-fixed-variant hard-shadow">
+<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" class="absolute top-0 left-0 w-full h-full" frameborder="0" src="https://www.youtube.com/embed/dNBkZBipbGs" title="CEO Coffee Testimonial Video 1"></iframe>
+</div>
+<!-- Video 2 -->
+<div class="relative pb-[56.25%] h-0 overflow-hidden rounded-xl border-4 border-primary-fixed-variant hard-shadow">
+<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" class="absolute top-0 left-0 w-full h-full" frameborder="0" src="https://www.youtube.com/embed/nrqdPKCfVgg" title="CEO Coffee Testimonial Video 2"></iframe>
+</div>
+<!-- Video 3 -->
+<div class="relative pb-[56.25%] h-0 overflow-hidden rounded-xl border-4 border-primary-fixed-variant hard-shadow sm:col-span-2 lg:col-span-1 sm:max-w-md sm:mx-auto lg:max-w-none lg:w-full">
+<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" class="absolute top-0 left-0 w-full h-full" frameborder="0" src="https://www.youtube.com/embed/nRIYB6g0tz4" title="CEO Coffee Testimonial Video 3"></iframe>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials Text -->
+<section class="py-16 md:py-24 px-4 bg-tertiary-fixed text-on-tertiary-fixed" id="testimonials">
+<div class="max-w-[1200px] mx-auto">
+<div class="text-center mb-12 px-4">
+<h2 class="font-headline-md text-headline-md mb-2">真实见证：大家都说赞！</h2>
+<p class="text-body-lg">全马各地 Uncle Aunty 的真实反馈</p>
+</div>
+<div class="grid lg:grid-cols-2 gap-8 mb-12 px-4 items-center">
+<img alt="Seminar event collage" class="w-full rounded-xl border-4 border-white hard-shadow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAtv6DKKiCXkndwsEJpvH_M1j2CxAA8Eb_cbXQC-3B6uZoC1C9UlcjjcxbhCpj0PhsGh9kq2XVMTDZ_vCQagvERL5rj0RAjre4c-iTA5TPC15RaLeUYu8CG8LG5cQANr9RpSJkc9eEFcEIE7xghf0jBcagHns3n4cOyC7H9S__H9JGpy_H4izCBQ6qnYgrSPicDWWvWWuZLWPGOiWHT_kpk0iqPfi9glihFduCHR5KVh0vt81oAKgA16ZugiBWKBB3gXhxzhbIp2MVk"/>
+<div class="space-y-6">
+<div class="bg-white p-6 rounded-lg border-2 border-tertiary shadow-md">
+<div class="flex text-secondary-container mb-2">
+<span class="material-symbols-outlined" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined" style='font-variation-settings: "FILL" 1;'>star</span>
+</div>
+<p class="font-body-md italic mb-4 text-on-background">"以前喝咖啡心跳很快，现在喝 CEO Coffee 很有 <span class="highlight-yellow px-1">精神好</span>，胃也不再痛了！"</p>
+<p class="font-label-bold text-on-background">— Uncle Lim, 68岁 (吉隆坡)</p>
+</div>
+<div class="bg-white p-6 rounded-lg border-2 border-tertiary shadow-md">
+<div class="flex text-secondary-container mb-2">
+<span class="material-symbols-outlined" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined" style='font-variation-settings: "FILL" 1;'>star</span>
+</div>
+<p class="font-body-md italic mb-4 text-on-background">"我的 <span class="highlight-yellow px-1">胃不痛了</span>，每天早上一定要来一杯，精神满满去巴刹！"</p>
+<p class="font-label-bold text-on-background">— Aunty Shirley, 62岁 (怡保)</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Value Stack Section -->
+<section class="py-16 md:py-24 px-4 bg-surface" id="offer">
+<div class="max-w-[1200px] mx-auto">
+<div class="max-w-2xl mx-auto bg-white p-6 sm:p-8 md:p-12 border-4 border-secondary-container hard-shadow relative">
+<div class="absolute -top-6 left-1/2 -translate-x-1/2 bg-error text-white px-6 py-2 font-black rounded-full text-lg sm:text-xl animate-pulse whitespace-nowrap">
+                    LIMITED TIME OFFER
+                </div>
+<h2 class="font-headline-md text-headline-md mb-8 mt-6 text-primary text-center">今天抢购，立省 RM119！</h2>
+<ul class="text-left space-y-4 mb-10 font-body-lg max-w-md mx-auto">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary shrink-0" style='font-variation-settings: "FILL" 1;'>check_circle</span>
+<span class="text-base sm:text-lg">2 盒 CEO Coffee (灵芝咖啡) <span class="line-through opacity-50">RM100</span></span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary shrink-0" style='font-variation-settings: "FILL" 1;'>check_circle</span>
+<span class="text-base sm:text-lg">1-对-1 专业健康顾问咨询 <span class="line-through opacity-50">RM99</span></span>
+</li>
+<li class="flex items-center gap-3 font-bold text-primary">
+<span class="material-symbols-outlined shrink-0" style='font-variation-settings: "FILL" 1;'>add</span>
+<span class="text-base sm:text-lg">全马免邮 (West Malaysia) FREE!</span>
+</li>
+</ul>
+<div class="border-t-2 border-dashed border-outline-variant py-8 text-center">
+<p class="text-body-lg text-tertiary mb-2">Total Value: <span class="line-through">RM199</span></p>
+<p class="font-display-lg text-display-lg text-error mb-4">TODAY ONLY: RM80!</p>
+</div>
+<div class="bg-secondary-fixed text-on-secondary-fixed-variant p-4 rounded-lg mb-8 font-label-bold animate-pulse-custom text-center text-sm sm:text-base">
+                    ⏳ 注意：营养师的时间快爆满了！只限首 10 位！
+                </div>
+<a class="block bg-primary text-white font-cta-text cta-text-responsive px-6 py-6 rounded-xl hard-shadow hover:scale-105 transition-transform active:scale-95 text-center" href="https://wa.link/duaqx4">
+                    马上点击！抢走我的健康咖啡！
+                </a>
+<div class="mt-8 flex justify-center gap-4 sm:gap-6">
+<img alt="Halal certified" class="h-8 sm:h-10" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0dgmgmD0eMy-mt_en3VX25tn1BjVwwqxYufVjZyoqd9bzXppFBY46xL-Zx_92bb11KmHiMGndGIoFxkr1MBcry8MMiYWvdJG2FdTBk0fn5dfAuLqE7FHiKp-VcNuZ0UnrFb0Q6EdpUqCy1o0c7nlQ0qzCQHsEsoU3jCLLqb4AVsFZinJ0fCqEtYq-PuzHZuEA87jYUk3fy8VBSaqHu2s_sWwCKqah1tUN-RYXOwhIwL2k2vHYj3rDa2F3F7tTvXnVSSu72FsQnuHl"/>
+<img alt="Secure checkout" class="h-8 sm:h-10" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBabfnzRgdRB6xxH5YnZnRyojycUIurkJDfY-H-Ji385PRkdwz0U-GPrzrmBnyQo3fUYLwjtDZmdE3TXZ9r3D6uTudskJvBUoApBa81AUosEmhkbP5tbRxUseEV6kZujCNO4hCscSYR982zQS3Diki72EcC1kCcKTUCmVSLnE8FTX23HoyTpV1OcMbRObKC2IbIqKk2WSoDW1U-meGaILZrZXnwsZjalu4gfiU7uT-qvshPxKAMCkQ0oJgXpedNFuhr_Xk9bOHnwEVT"/>
+<img alt="Fast shipping" class="h-8 sm:h-10" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEP5IdSce-vBrQuhXT8FGTtgC2QxWlM8_bMvnqUuGIZTlWje7f9Ef4zAIKD3Sj9eQ2p8eiO9tRCJUwQC2RuPtZLG640ZzSKDnmoNPYlGDr_61hhI0v7T_oGQRFmemQNyGrMh46JyLE0tEUPSMgYZnVqZl-itFxvT2_aj-1OhHeBeZD4dlUU8yixXoixUnqELOCHN7EYcJnw-B6TQHBVJI2-_tLlvF9_Soed8BPqWxExaSerLC4jKiSifJXEQd1Ju6J6u4y9mjZScW_"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Form Section -->
+<section class="py-12 px-4 bg-surface">
+<div class="max-w-3xl mx-auto">
+<iframe frameborder="0" height="600" marginheight="0" marginwidth="0" src="https://tally.so/embed/gDvBgD?alignLeft=1&amp;hideTitle=1&amp;transparentBackground=1&amp;dynamicHeight=1" title="Contact Form" width="100%"></iframe>
+</div>
+</section>
+<!-- Appointment Section -->
+<section class="py-16 md:py-24 px-4 bg-surface-container-low border-t-4 border-secondary">
+<div class="max-w-4xl mx-auto">
+<h2 class="font-headline-md text-headline-md text-center text-primary mb-12">选择你的预约时间</h2>
+<div class="calendly-inline-widget rounded-xl overflow-hidden border-2 border-outline-variant" data-processed="true" data-url="https://calendly.com/wah1030/meet-with-me" style="position: relative;min-width:320px;height:700px;">
+<div class="calendly-spinner"><div class="calendly-bounce1"></div><div class="calendly-bounce2"></div><div class="calendly-bounce3"></div></div>
+<iframe frameborder="0" height="100%" src="https://calendly.com/wah1030/meet-with-me?embed_domain=&amp;embed_type=Inline" title="Select a Date &amp; Time - Calendly" width="100%"></iframe>
+</div>
+<script async="" src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript"></script>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="py-16 md:py-24 px-4 bg-surface-container-high" id="faq">
+<div class="max-w-[1200px] mx-auto">
+<h2 class="font-headline-md text-headline-md text-center mb-12">常见问题 FAQ</h2>
+<div class="max-w-3xl mx-auto space-y-4 px-4">
+<!-- FAQ 1 -->
+<details class="bg-white border-2 border-outline rounded-lg group">
+<summary class="p-6 font-subheadline cursor-pointer list-none flex justify-between items-center hover:bg-surface-container-low transition-colors">
+                        CEO Coffee 和普通的咖啡有什么不同？
+                        <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="p-6 border-t-2 border-outline-variant text-body-md">
+                        CEO Coffee 含有顶级灵芝提取物，能够中和咖啡因的刺激感，不伤胃且能提升免疫力，选用椰子油代替奶精，更加健康。
+                    </div>
+</details>
+<!-- FAQ 2 -->
+<details class="bg-white border-2 border-outline rounded-lg group">
+<summary class="p-6 font-subheadline cursor-pointer list-none flex justify-between items-center hover:bg-surface-container-low transition-colors">
+                        灵芝咖啡会有中药味吗？
+                        <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="p-6 border-t-2 border-outline-variant text-body-md">
+                        完全不会！灵芝通过高科技萃取，保留了有效成分，但口感依然是纯正、浓郁、顺滑的高级咖啡香气。
+                    </div>
+</details>
+<!-- FAQ 3 -->
+<details class="bg-white border-2 border-outline rounded-lg group" open="">
+<summary class="p-6 font-subheadline cursor-pointer list-none flex justify-between items-center hover:bg-surface-container-low transition-colors">
+                        喝了会睡不着觉吗？
+                        <span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="p-6 border-t-2 border-outline-variant text-body-md">
+                        灵芝具有调节神经系统的作用，大部分顾客反馈喝了 CEO Coffee 后精神状态更好，但晚上并不会出现像普通咖啡那样的失眠问题。
+                    </div>
+</details>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 px-4 bg-inverse-surface dark:bg-surface-container-lowest text-inverse-on-surface dark:text-on-surface border-t-4 border-secondary">
+<div class="max-w-[1200px] mx-auto flex flex-col items-center text-center gap-8">
+<div class="font-headline-md text-on-primary">CEO COFFEE</div>
+<div class="flex flex-wrap justify-center gap-x-8 gap-y-4 text-surface-variant font-label-bold">
+<a class="hover:text-primary-fixed transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-primary-fixed transition-colors" href="#">Terms of Service</a>
+<a class="hover:text-primary-fixed transition-colors" href="#">Halal Certifications</a>
+<a class="hover:text-primary-fixed transition-colors" href="#">Contact Us</a>
+</div>
+<p class="font-body-md text-body-md max-w-2xl opacity-75">
+            © 2024 CEO Coffee Malaysia. All Rights Reserved. Not a substitute for medical advice.
+        </p>
+</div>
+</footer>
+<!-- Bottom Nav for Mobile -->
+<div class="lg:hidden fixed bottom-0 left-0 w-full bg-white border-t border-surface-variant flex justify-around py-3 z-50">
+<a class="flex flex-col items-center text-secondary" href="#benefits">
+<span class="material-symbols-outlined">health_and_safety</span>
+<span class="text-[10px] font-label-bold">Benefits</span>
+</a>
+<a class="flex flex-col items-center text-primary animate-pulse" href="https://wa.link/duaqx4">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span class="text-[10px] font-label-bold">Buy Now</span>
+</a>
+<a class="flex flex-col items-center text-secondary" href="#faq">
+<span class="material-symbols-outlined">help</span>
+<span class="text-[10px] font-label-bold">FAQ</span>
+</a>
+</div>
+<script>
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            const targetId = this.getAttribute('href');
+            if (targetId === '#') return;
+            e.preventDefault();
+            const target = document.querySelector(targetId);
+            if (target) {
+                const headerOffset = 80;
+                const elementPosition = target.getBoundingClientRect().top;
+                const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+                window.scrollTo({
+                    top: offsetPosition,
+                    behavior: 'smooth'
+                });
+            }
+        });
+    });
+</script>
+</body></html>
